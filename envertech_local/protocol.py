@@ -39,9 +39,9 @@ class InverterClient:
         except asyncio.TimeoutError:
             return None
 
-    def parse_data(self, raw: list[int]) -> tuple[dict, int | None, int]:
+    def parse_data(self, raw: list[int]) -> tuple[dict, int | None, int | None]:
         if not raw or len(raw) < 22:
-            return {}, None
+            return {}, None, None
 
         control_code = int.from_bytes(raw[4:6], "big")
         data = {}
