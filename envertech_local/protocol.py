@@ -39,7 +39,7 @@ class InverterClient:
         except asyncio.TimeoutError:
             return None
 
-    def parse_data(self, raw: list[int]) -> tuple[dict, int | None]:
+    def parse_data(self, raw: list[int]) -> tuple[dict, int | None, int]:
         if not raw or len(raw) < 22:
             return {}, None
 
