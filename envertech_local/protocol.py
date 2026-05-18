@@ -1,4 +1,5 @@
 #protocol.py
+from __future__ import annotations
 import asyncio
 import logging
 from .utils import parse_module_data
