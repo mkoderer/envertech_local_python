@@ -12,7 +12,6 @@ __all__ = [
     "build_inverter_break_command",
     "build_inverter_powercontrol_command",
     "build_inverter_command",
-    "hex_string_to_bytes",
     "check_cs",
     "parse_module_data",
     "get_inverter_data",
